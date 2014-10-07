@@ -1,14 +1,16 @@
 Change log
 ==========
-
-### Prior to version implementation:
+## Script
+#### Prior to version implementation:
 * Initial upload.
 * Removed the need to have a local copy of gamelist.txt, will now read from a webpage.
 
-### 1.0
+#### 1.0
 (7th October 2014)
 * Introduced a simple way to check for script updates.
 * Moved default dir from /usr/share/games to $HOME/.local/share/games.
 * Removed the need for superuser permissions.
 * Added -s (or -silent) and -v (or -verbose) flags.
 * Added basic -b (or -backup) and -d (or -dir) flags implementation.
+
+## Games list
