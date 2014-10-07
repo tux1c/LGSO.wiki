@@ -1,5 +1,3 @@
-Change log
-==========
 ## Script
 #### Prior to version implementation:
 * Initial upload.
