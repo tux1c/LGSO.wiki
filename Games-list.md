@@ -1,4 +1,6 @@
 Supported games list
 ====================
-
-None for now.
+* 3089
+* 7 Days to Die
+* Blade of Destiny
+* Planet Explorers
