@@ -11,6 +11,11 @@
 * Added -s (or -silent) and -v (or -verbose) flags.
 * Added basic -b (or -backup) and -d (or -dir) flags implementation.
 
+#### 1.1
+(8th October 2014)
+* Added checks to wether the save exists & is not a symlink.
+* Various unneeded small comments removed.
+
 ## Games list
 #### 8th October 2014
 * Added 3089
