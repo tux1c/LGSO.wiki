@@ -12,3 +12,8 @@
 * Added basic -b (or -backup) and -d (or -dir) flags implementation.
 
 ## Games list
+#### 8th October 2014
+* Added 3089
+* Added 7 Days to Die
+* Added Blade of Destiny
+* Added Planet Explorers
