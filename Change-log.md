@@ -21,6 +21,13 @@
 * Added basic support for restore.
 * Started adding functions for better readibility
 
+#### 1.2
+(16 October 2014)
+* Added XDG support. (refer to issue [#4](https://github.com/Tux1c/LGSO/issues/4))
+* Added backup function. 
+* Made the code more readable. 
+* LGSO will now check if it copied the directory succesfully before removing the old one.
+
 ## Games list
 #### 8th October 2014
 * Added 3089
