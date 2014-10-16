@@ -6,7 +6,7 @@ How to use
 
 Simply clone this repo and execute ./lgso.sh.  
 There are various additional flags you can use:  
-* -b or -backup -> Compresses all of your saves directory into a one tar, which will act as a backup. (not yet fully implemented).
+* -b or -backup -> Compresses all of your saves directory into a one tar, which will act as a backup.
 * -d or -dir /path/to/dir -> Changes the new save location to the one you have specified (not yet fully implemented).
 * -r or -restore -> Restores the backup the script created (not yet implemented).
 * -s or -silent -> Suppresses all output.
