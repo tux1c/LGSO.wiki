@@ -16,6 +16,11 @@
 * Added checks to wether the save exists & is not a symlink.
 * Various unneeded small comments removed.
 
+#### 1.11
+(16 October 2014)
+* Added basic support for restore.
+* Started adding functions for better readibility
+
 ## Games list
 #### 8th October 2014
 * Added 3089
