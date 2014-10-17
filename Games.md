@@ -10,7 +10,7 @@ Supported games list
 * [Blade of Destiny](https://github.com/Tux1c/LGSO/wiki/Blade-of-Destiny)
 * [Blockstorm](https://github.com/Tux1c/LGSO/wiki/Blockstorm)
 * [Borderlands 2](https://github.com/Tux1c/LGSO/wiki/Borderlands-2)
-* Bridge Constructor
+* [Bridge Constructor](https://github.com/Tux1c/LGSO/wiki/Bridge-Constructor)
 * Broken Sword 2
 * Capsized
 * Cave Story +
