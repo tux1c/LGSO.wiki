@@ -35,7 +35,7 @@
 * Added Blade of Destiny
 * Added Planet Explorers
 
-#### 17th October 2014 (in the courtesy of [iensensama](http://www.gamingonlinux.com/profiles/1851/) from GOL)
+#### 17th October 2014 (courtesy of [iensensama](http://www.gamingonlinux.com/profiles/1851/) from GOL)
 * 3089
 * 7 Days to Die
 * Amnesia
