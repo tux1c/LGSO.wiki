@@ -34,19 +34,16 @@
 
 ## Games list
 #### 8th October 2014
-* Added 3089
-* Added 7 Days to Die
-* Added Blade of Destiny
-* Added Planet Explorers
-
-#### 17th October 2014 (courtesy of [iensensama](http://www.gamingonlinux.com/profiles/1851/) from GOL)
 * 3089
 * 7 Days to Die
+* Blade of Destiny
+* Planet Explorers
+
+#### 17th October 2014 (courtesy of [iensensama](http://www.gamingonlinux.com/profiles/1851/) from GOL)
 * Amnesia
 * And Yet It Moves
 * Anomaly 2
 * Bards Tale
-* Blade of Destiny
 * Blockstorm
 * Borderlands 2
 * Bridge Constructor
@@ -78,7 +75,6 @@
 * Mark of the Ninja
 * Paranautical Activity
 * Perfection
-* Planet Explorers
 * Project Night
 * Rocket Birds
 * Runner 2
