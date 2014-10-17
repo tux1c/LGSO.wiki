@@ -7,7 +7,7 @@ Supported games list
 * [And Yet It Moves](https://github.com/Tux1c/LGSO/wiki/And-Yet-It-Moves)
 * [Anomaly 2](https://github.com/Tux1c/LGSO/wiki/Anomaly-2)
 * [Bards Tale](https://github.com/Tux1c/LGSO/wiki/Bards-Tale)
-* Blade of Destiny
+* [Blade of Destiny](https://github.com/Tux1c/LGSO/wiki/Blade-of-Destiny)
 * Blockstorm
 * Borderlands 2
 * Bridge Constructor
