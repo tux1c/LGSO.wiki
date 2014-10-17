@@ -13,44 +13,44 @@ Supported games list
 * [Bridge Constructor](https://github.com/Tux1c/LGSO/wiki/Bridge-Constructor)
 * [Broken Sword 2](https://github.com/Tux1c/LGSO/wiki/Broken-Sword-2)
 * [Capsized](https://github.com/Tux1c/LGSO/wiki/Capsized)
-* Cave Story +
-* Defenders Quest
-* Don't Move
-* Dungeon of Dredmor
-* Dust: An Elysian Tail
-* Eets 2
-* Fester Mudd
-* Fez
-* Floating Point
-* Gateways
-* GunPoint
-* Hammer Fight
-* Hoard
-* Iesabel
-* Inescapable
-* Intrusion 2
-* Ittle Dew
-* Kairo
-* Killing Floor
-* Legend of Dungeon
-* Legends of Aethereus
-* Level 22
-* LYNE
-* Mark of the Ninja
-* Paranautical Activity
-* Perfection
+* [Cave Story +](https://github.com/Tux1c/LGSO/wiki/Cave-Story--)
+* [Defenders Quest](https://github.com/Tux1c/LGSO/wiki/Defenders-Quest)
+* [Don't Move](https://github.com/Tux1c/LGSO/wiki/Don%27t-Move)
+* [Dungeon of Dredmor](https://github.com/Tux1c/LGSO/wiki/Dungeon-of-Dredmor)
+* [Dust: An Elysian Tail](https://github.com/Tux1c/LGSO/wiki/Dust:-An-Elysian-Tail)
+* [Eets 2](https://github.com/Tux1c/LGSO/wiki/Eets-2)
+* [Fester Mudd](https://github.com/Tux1c/LGSO/wiki/Fester-Mudd)
+* [Fez](https://github.com/Tux1c/LGSO/wiki/Fez)
+* [Floating Point](https://github.com/Tux1c/LGSO/wiki/Floating-Point)
+* [Gateways](https://github.com/Tux1c/LGSO/wiki/Gateways)
+* [GunPoint](https://github.com/Tux1c/LGSO/wiki/GunPoint)
+* [Hammer Fight](https://github.com/Tux1c/LGSO/wiki/Hammer-Fight)
+* [Hoard](https://github.com/Tux1c/LGSO/wiki/Hoard)
+* [Iesabel](https://github.com/Tux1c/LGSO/wiki/Iesabel)
+* [Inescapable](https://github.com/Tux1c/LGSO/wiki/Inescapable)
+* [Intrusion 2](https://github.com/Tux1c/LGSO/wiki/Intrusion-2)
+* [Ittle Dew](https://github.com/Tux1c/LGSO/wiki/Ittle-Dew)
+* [Kairo](https://github.com/Tux1c/LGSO/wiki/Kairo)
+* [Killing Floor](https://github.com/Tux1c/LGSO/wiki/Killing-Floor)
+* [Legend of Dungeon](https://github.com/Tux1c/LGSO/wiki/Legend-of-Dungeon)
+* [Legends of Aethereus](https://github.com/Tux1c/LGSO/wiki/Legends-of-Aethereus)
+* [Level 22](https://github.com/Tux1c/LGSO/wiki/Level-22)
+* [LYNE](https://github.com/Tux1c/LGSO/wiki/LYNE)
+* [Mark of the Ninja](https://github.com/Tux1c/LGSO/wiki/Mark-of-the-Ninja)
+* [Paranautical Activity](https://github.com/Tux1c/LGSO/wiki/Paranautical-Activity)
+* [Perfection](https://github.com/Tux1c/LGSO/wiki/Perfection)
 * [Planet Explorers](https://github.com/Tux1c/LGSO/wiki/Planet-Explorers)
-* Project Night
-* Rocket Birds
-* Runner 2
-* Rust
-* Solar 2
-* Surgeon Simulator
-* Sword of the Stars: The Pit
-* Teslagrad
-* The Book of Unwritten Tale
-* The Journey Down
-* The Swapper
-* Toki Tori 2 +
-* Trine 2
-* Type Rider
+* [Project Night](https://github.com/Tux1c/LGSO/wiki/Project-Night)
+* [Rocket Birds](https://github.com/Tux1c/LGSO/wiki/Rocket-Birds)
+* [Runner 2](https://github.com/Tux1c/LGSO/wiki/Runner-2)
+* [Rust](https://github.com/Tux1c/LGSO/wiki/Rust)
+* [Solar 2](https://github.com/Tux1c/LGSO/wiki/Solar-2)
+* [Surgeon Simulator](https://github.com/Tux1c/LGSO/wiki/Surgeon-Simulator)
+* [Sword of the Stars: The Pit](https://github.com/Tux1c/LGSO/wiki/Sword-of-the-Stars:-The-Pit)
+* [Teslagrad](https://github.com/Tux1c/LGSO/wiki/Teslagrad)
+* [The Book of Unwritten Tale](https://github.com/Tux1c/LGSO/wiki/The-Book-of-Unwritten-Tale)
+* [The Journey Down](https://github.com/Tux1c/LGSO/wiki/The-Journey-Down)
+* [The Swapper](https://github.com/Tux1c/LGSO/wiki/The-Swapper)
+* [Toki Tori 2 +](https://github.com/Tux1c/LGSO/wiki/Toki-Tori-2--)
+* [Trine 2](https://github.com/Tux1c/LGSO/wiki/Trine-2)
+* [Type Rider](https://github.com/Tux1c/LGSO/wiki/Type-Rider)
