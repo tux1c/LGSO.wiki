@@ -4,7 +4,7 @@ Supported games list
 * [3089](https://github.com/Tux1c/LGSO/wiki/3089)
 * [7 Days to Die](https://github.com/Tux1c/LGSO/wiki/7-Days-to-Die)
 * [Amnesia](https://github.com/Tux1c/LGSO/wiki/Amnesia)
-* And Yet It Moves
+* [And Yet It Moves](https://github.com/Tux1c/LGSO/wiki/And-Yet-It-Moves)
 * Anomaly 2
 * Bards Tale
 * Blade of Destiny
