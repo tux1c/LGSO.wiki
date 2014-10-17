@@ -8,7 +8,7 @@ Supported games list
 * [Anomaly 2](https://github.com/Tux1c/LGSO/wiki/Anomaly-2)
 * [Bards Tale](https://github.com/Tux1c/LGSO/wiki/Bards-Tale)
 * [Blade of Destiny](https://github.com/Tux1c/LGSO/wiki/Blade-of-Destiny)
-* Blockstorm
+* [Blockstorm](https://github.com/Tux1c/LGSO/wiki/Blockstorm)
 * Borderlands 2
 * Bridge Constructor
 * Broken Sword 2
