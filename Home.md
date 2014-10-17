@@ -12,3 +12,4 @@ There are various additional flags you can use:
 * -s or -silent -> Suppresses all output.
 * -v or -verbose -> Increases output with additional information.
   
+# LGSO currently supports 53 games.  
