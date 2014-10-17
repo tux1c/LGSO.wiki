@@ -12,7 +12,7 @@ Supported games list
 * [Borderlands 2](https://github.com/Tux1c/LGSO/wiki/Borderlands-2)
 * [Bridge Constructor](https://github.com/Tux1c/LGSO/wiki/Bridge-Constructor)
 * [Broken Sword 2](https://github.com/Tux1c/LGSO/wiki/Broken-Sword-2)
-* Capsized
+* [Capsized](https://github.com/Tux1c/LGSO/wiki/Capsized)
 * Cave Story +
 * Defenders Quest
 * Don't Move
