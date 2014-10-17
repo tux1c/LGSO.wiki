@@ -28,6 +28,10 @@
 * Made the code more readable. 
 * LGSO will now check if it copied the directory succesfully before removing the old one.
 
+#### 1.21
+(17 October 2014)
+* Fixed an error with xdg_check() function.
+
 ## Games list
 #### 8th October 2014
 * Added 3089
