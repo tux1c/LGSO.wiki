@@ -24,10 +24,7 @@ This function backs up the save game data.
   
 ## restore()
 This function is incomplete, it should restore user's save game data.  
-  
-  
-  
-  
-  
-  
+
+***
+
 Any recommendations and suggestions for this page would be greatly welcomed.
