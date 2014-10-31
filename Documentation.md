@@ -13,7 +13,7 @@ This function checks if the user had set an XDG_DATA_HOME variable, and replaces
 ## read_flags()
 This function simply handles the flags that the user had set, and applies the changes, if needed.  
   
-## move_saver()
+## move_save()
 This function is very important, it tries to move the save files to the new location ($NEW_DIR), and then, verifies it's success.  
   
 ## verify_cp()
