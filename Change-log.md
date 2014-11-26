@@ -88,4 +88,7 @@
 * The Swapper
 * Toki Tori 2 +
 * Trine 2
-* Type Rider
+* Type Rider  
+  
+#### 21st November 2014
+~Added 262 games to LGSO, a list will be available soon~
