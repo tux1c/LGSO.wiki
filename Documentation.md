@@ -4,7 +4,7 @@ Although this is a very simple script, I have decided to write a simple document
 The main function is, as the name suggests, the main function of LGSO.  
 This function gets executed as the script starts running, and manages the whole script, while executing different functions and dealing with their return values.  
   
-**Gets:** Flags.
+**Gets:** Flags.  
 **Returns:** 0 on succes, 1 on fail.  
   
 ## check_update()
@@ -16,7 +16,7 @@ This function checks if the user had set an XDG_DATA_HOME variable, and replaces
 ## read_flags()
 This function simply handles the flags that the user had set, and applies the changes, if needed.  
   
-**Gets:** Flags.
+**Gets:** Flags.  
   
 ## move_save()
 This function is very important, it tries to move the save files to the new location ($NEW_DIR).  
