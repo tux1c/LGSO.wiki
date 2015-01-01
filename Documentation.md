@@ -1,4 +1,4 @@
-Although this is a very simple script, I have decided to write a simple documentation page, for people to learn from, this page will go into each function and explain what it does.  
+Even though this is a very simple script, I have decided to write a simple documentation page, for people to learn from, this page will go into each function and explain what it does.  
   
 ## main()
 The main function is, as the name suggests, the main function of LGSO.  
