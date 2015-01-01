@@ -91,4 +91,264 @@
 * Type Rider  
   
 #### 21st November 2014
-~Added 262 games to LGSO, a list will be available soon~
+* 0 A.D.
+* 10,000,000
+* 1001 Spikes
+* 3079
+* A Virus Named Tom
+* AaaaaAAaaaAAAaaAAAAaAAAAA!!! for the Awesome
+* Always Remember Me
+* Amnesia: A Machine for Pigs
+* Anna - Extended Edition
+* Anodyne
+* Anomaly Defenders
+* Anomaly Korea
+* Anomaly Warzone Earth
+* Another World
+* Antichamber
+* Aquaria
+* Arma Tactics
+* Atom Zombie Smasher
+* Avadon: The Black Fortress
+* Awesomenauts
+* Bad Hotel
+* Baldurs Gate: Enhanced Edition
+* Ballpoint Universe: Infinite
+* Bastion
+* Battle Worlds: Kronos
+* Beat Hazard
+* Beatbuddy: Tale of the Guardians
+* Bionic Dues
+* Bit.Trip Beat
+* Bit.Trip Presents Runner 2: Future Legend of Rhythm Alien
+* Bit.Trip Runner
+* Blackwell Convergence
+* Blackwell Legacy
+* Blackwell Unbound
+* Blocks That Matter
+* Blueberry Garden
+* Borderlands: The Pre-Sequel
+* Botanicula
+* Braid
+* Breach and Clear
+* Broken Age
+* Broken Sword 5 - The Serpents Curse
+* Broken Sword: Shadow of the Templars: Directors Cut
+* Brutal Legend
+* Card City
+* Cargo Commander
+* Chocolate Castle
+* Cities in Motion
+* Cities in Motion 2
+* Civilization V
+* Closure
+* Cogs
+* Continue?9876543210
+* Costume Quest
+* Costume Quest 2
+* Crayon Physics Deluxe
+* Crusader Kings II
+* Cube 2: Sauerbraten
+* Cubemen
+* Cubemen 2
+* Darwinia
+* Deadfall Adventures
+* Dear Esther
+* Defcon
+* Democracy 3
+* Deponia: The Complete Journey
+* Don't Starve
+* Door Kickers
+* Dreamfall Chapters
+* Dungeon Defenders
+* Dungeon Hearts
+* Dustforce
+* Dynamite Jack
+* Dysfunctional Systems: Learning to Manage Chaos
+* Edge
+* Eets Munchies
+* Electronic Super Joy
+* Electronic Super Joy: Groove City
+* English Country Tune
+* Escape Goat
+* Escape Goat 2
+* Eufloria
+* Euro Truck Simulator 2
+* Europa Universalis IV
+* Expeditions: Conquistador
+* Faerie Solitaire
+* FarSky
+* Fieldrunners
+* Fieldrunners 2
+* Fist Puncher
+* Football Manager 2014
+* Fortix 2
+* Fotonica
+* Foul Play
+* Fractal: Make Blooms Not War
+* Frozen Synapse
+* FTL: Faster Than Light
+* Full Bore
+* Game Dev Tycoon
+* Gemini Rue
+* Gish
+* Glare
+* Gods Will Be Watching
+* Gone Home
+* Gratuitous Space Battles
+* Greed Corp
+* Guacamelee!
+* Guns of Icarus Online
+* Hack n Slash
+* Heavy Bullets
+* Hero Academy
+* Hotline Miami
+* Insanely Twisted Shadow Planet
+* Ironclad Tactics
+* Jack Claw
+* Jack Lumber
+* Jamestown: Legend of the Lost Colony
+* Jaspers Journeys
+* Jazzpunk
+* Journey of a Roach
+* Katawa Shoujo
+* Kentucky Route Zero
+* Knytt Underground
+* Legend of Grimrock
+* Leisure Suit Larry in the Land of the Lounge Lizards: Reloaded
+* Limbo
+* Little Inferno
+* Low Light Combat
+* Luftrausers
+* Lugaru
+* Luxuria Superbia
+* Maia
+* Megabyte Punch
+* Metal Slug 3
+* Minecraft
+* MirrorMoon EP
+* Monaco
+* Montagues Mount
+* Mount and Blade: Warband
+* MouseCraft
+* Multiwinia
+* Natural Selection 2
+* NightSky
+* Nihilumbra
+* Oil Rush
+* OlliOlli
+* OpenTTD
+* Organ Trail: Directors Cut
+* Osmos
+* Overgrowth
+* Painkiller: Hell and Damnation
+* Papers, Please
+* Papo and Yo
+* Penny Arcades On the Rain-Slick Precipice of Darkness: Episode One
+* Penny Arcades On the Rain-Slick Precipice of Darkness: Episode Two
+* Penumbra: Black Plague
+* Penumbra: Overture
+* PixelJunk Shooter
+* Planetary Annihilation
+* Postal
+* Postal 2
+* Prison Architect
+* Proteus
+* Psychonauts
+* Puddle
+* Quake Live
+* Race the Sun
+* Race To Mars
+* Receiver
+* Red Eclipse
+* Red Orchestra: Ostfront 41-45
+* Redshirt
+* Reus
+* Revenge of the Titans
+* Risk of Rain
+* Rochard
+* Rogue Legacy
+* Rush
+* Rymdkapsel
+* Sanctum 2
+* Savant - Ascent
+* Shadowgrounds
+* Shadowgrounds: Survivor
+* Shadowrun Returns
+* Shank
+* Shank 2
+* Shatter
+* Shipwreck
+* Shovel Knight
+* Signal Ops
+* Skulls of the Shogun
+* Skyward Collapse
+* Snapshot
+* Snuggle Truck
+* Soulcaster
+* Soulcaster II
+* Space Hulk
+* Space Pirates and Zombies
+* Spacebase DF-9
+* SpaceChem
+* Spirits
+* Splice
+* Stacking
+* Starseed Pilgrim
+* Stealth Bastard Deluxe
+* SteamWorld Dig
+* Steel Storm: Burning Retribution
+* Super Hexagon
+* Super Meat Boy
+* Super Splatters
+* Superbrothers: Sword and Sworcery EP
+* Survivor Squad
+* Swords and Soldiers
+* Symphony
+* System Shock 2
+* Tales from Space: Mutant Blobs Attack
+* Tetrobot and Co.
+* The 39 Steps
+* The Bards Tale
+* The Basement Collection
+* The Binding of Isaac: Rebirth
+* The Book of Unwritten Tales: The Critter Chronicles
+* The Cave
+* The Journey Down: Chapter Two
+* The Powerpuff Girls: Defenders of Townsville
+* The Shivah: Kosher Edition
+* The Witcher 2: Assassins of Kings
+* Thomas Was Alone
+* Ticket to Ride
+* Tidalis
+* Titan Attacks
+* To the Moon
+* Toki Tori
+* Torchlight
+* Tower of Guns
+* TowerFall Ascension
+* Transistor
+* Trine
+* Ultratron
+* Uplink
+* Urban Terror
+* Vessel
+* Volgarr the Viking
+* Voxatron
+* VVVVVV
+* Waking Mars
+* Wargame: European Escalation
+* Warsow
+* Wasteland
+* Wasteland 2
+* Waveform
+* Wizorb
+* Wolfenstein: Enemy Territory
+* World of Goo
+* World of Padman
+* Worms Reloaded
+* X3: Terran Conflict
+* XCOM: Enemy Unknown
+* Xonotic
+* Zen Bound 2
+* Zen Puzzle Garden
