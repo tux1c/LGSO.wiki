@@ -266,7 +266,6 @@ Supported games list
 * Tetrobot and Co.
 * The 39 Steps
 * The Bards Tale
-* The Basement Collection
 * The Binding of Isaac: Rebirth
 * [The Book of Unwritten Tale](https://github.com/Tux1c/LGSO/wiki/The-Book-of-Unwritten-Tale)
 * The Book of Unwritten Tales: The Critter Chronicles
