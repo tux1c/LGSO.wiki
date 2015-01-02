@@ -351,4 +351,7 @@
 * XCOM: Enemy Unknown
 * Xonotic
 * Zen Bound 2
-* Zen Puzzle Garden
+* Zen Puzzle Garden  
+  
+#### 2nd December 2014
+* Removed The Basement Collection (Reported by [https://github.com/etam](etam) https://github.com/Tux1c/LGSO/issues/7)
