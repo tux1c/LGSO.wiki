@@ -32,6 +32,16 @@
 (17 October 2014)
 * Fixed an error with xdg_check() function.
 
+#### 1.30 (courtesy of [etam](https://github.com/etam))
+(3 January 2015)
+* read_flags now uses cases instead of if and else statements.
+* strings are now quoted.
+* cp -a is used instead of cp -r
+* global and local variables sorted
+* [other various enhancements](https://github.com/Tux1c/LGSO/pull/8).
+
+
+
 ## Games list
 #### 8th October 2014
 * 3089
