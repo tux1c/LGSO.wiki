@@ -40,7 +40,17 @@
 * global and local variables sorted
 * [other various enhancements](https://github.com/Tux1c/LGSO/pull/8).
 
+#### 1.40
+(9 February 2015)
+* Fixed an error with xdg_check() function.
+* Finished restore() function.
+* Added --help and --version.
+* Other small fixes.
 
+
+#### 1.41
+(13 February 2015)
+* Restore() now untars the latest backup
 
 ## Games list
 #### 8th October 2014
