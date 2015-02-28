@@ -1,5 +1,5 @@
 LGSO is a simple, lightweight tool to organize your games' save files.  
-LGSO will move all of your save data to $HOME/.local/share/games (or, if you set something else by editing the script or using the -d / -dir flag) and create a symlink instead of the original save locations, so games can still read all of the needed data, and all your saves will be stored in the desired location.  
+LGSO will move all of your save data to $HOME/.local/share/games (or, if you set something else by editing the script or using the $XDG_DATA_HOME) and create a symlink instead of the original save locations, so games can still read all of the needed data, and all your saves will be stored in the desired location.  
 
 How to use
 ==========
