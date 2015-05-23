@@ -15,4 +15,4 @@ There are various additional flags you can use:
 * -V or --version -> output version information and exit.  
 * -h or --help -> display help and exit.  
   
-# LGSO currently supports 313 games.  
+# LGSO currently supports 314 games.  
