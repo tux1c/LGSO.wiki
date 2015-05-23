@@ -96,6 +96,7 @@ Supported games list
 * Eets Munchies
 * Electronic Super Joy
 * Electronic Super Joy: Groove City
+* Empire: Total War
 * English Country Tune
 * Escape Goat
 * Escape Goat 2
